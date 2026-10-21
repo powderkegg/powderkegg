@@ -1,5 +1,5 @@
 # <p align="center"> I LOVE MY BOYFRIEND!!!! ![td ekko new!!](https://file.garden/ac1Fx418jk1XQtqJ/tumblr_75a510c69d249053ae63128ee79266a6_50d40ffa_1280.gif.webp)
-# <p align="center"> [zombie slayyaaaaa](https://guns.lol/powderkegg)  
+# <p align="center"> [zombie slayyaaaaa](https://guns.lol/demolitiondiva)  
 
 ### <p align="center">  [rentry](https://rentry.co/powsrentry) / [prns](https://pronouns.cc/@powderkegg) / [ata](https://powderkegg.atabook.org/)
 
