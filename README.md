@@ -1,9 +1,5 @@
 # <p align="center"> I LOVE MY BOYFRIEND!!!! ![td ekko new!!](https://file.garden/ac1Fx418jk1XQtqJ/tumblr_75a510c69d249053ae63128ee79266a6_50d40ffa_1280.gif.webp)  
 <p align="center"> this is a stud btw #studdko
-  
-# <p align="center"> [zombie slayyaaaaa](https://guns.lol/demolitiondiva)  
-
-### <p align="center">  [rentry](https://rentry.co/powsrentry) / [prns](https://pronouns.cc/@powderkegg) / [ata](https://powderkegg.atabook.org/)
 
 <p align="center">
 byi, im a freak and i make a lot of nasty jokes + im very direct and can be mean at times, also somtimes speak in 3rd person #cringe 
